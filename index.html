@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reinhard Soma CV</title>
+<meta name="claude:search" content="A personal portfolio and CV website for a product UX designer and researcher, styled like an online class landing page: black page, a rounded full-width video banner with the name, buttons and a rotating 3D chess king at the top, a filterable grid of selected project cards with cover images, numbered process cards with film stills, chapter cards, impact figures, an instructor bio with a black-and-white portrait, and a link to a separate full CV page. Asking for the full CV or portfolio opens a dialog with LinkedIn and WhatsApp buttons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a CV presented as a premium online class page, cinematic and dark
+   IDEA a class landing page where the instructor is Reinhard and the lessons are how he works
+   PICTURE a rounded video banner at the top with the name and a 3D chess scene recreating the CV cover: a digital chess scene: a dark glass king with glowing contours and a scanning ring for human leadership, holographic AI pieces, a neon grid chessboard, data pulses and rising particles and flowing light lines; film stills on lesson cards; black-and-white portrait in the instructor section
+   COLOUR true black page, graphite panels, warm off-white text, the owner's blue as the only accent
+   TYPE Inter Tight 600 with open tracking for UI and headings, Playfair Display for the class title
+   LAYOUT top bar, nav, 50/50 hero, carousels of cards, centred CTAs; phone: portrait, then panel, then cards */
+:root{color-scheme:dark;--bg:#000;--ink:#fffef2;--mute:#b3b3b0;--dim:#8a8a87;--panel:#1c1c1e;--card:#232326;--line:#33333a;--blue:oklch(0.59 0.205 264);--blue-hi:oklch(0.69 0.149 264);--sky:oklch(0.79 0.097 264);--serif:"Playfair Display",Georgia,serif;--sans:"Inter Tight",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans);letter-spacing:.02em;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.2;letter-spacing:.03em}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(40px,5vw,72px)}
+.sec h2{font-size:clamp(26px,3vw,32px)}
+.sub{display:inline-block;margin-top:6px;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;font:600 16px/1 var(--sans);letter-spacing:.02em;text-decoration:none;border:1px solid transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.solid{background:var(--blue);color:#fff}
+.out{background:transparent;color:var(--ink);border-color:#5a5a5f}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+@media (hover:hover){.solid:hover{background:var(--blue-hi)}.out:hover{border-color:var(--ink)}}
+.lg{display:block;width:72px;height:72px;border-radius:14px;object-fit:cover;background:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.lg.sm{width:44px;height:44px;border-radius:10px;justify-self:center}
+.lgs{display:flex;gap:8px;justify-content:center}
+.ch .lgs{margin:0 auto 16px}
+.lgs.sm{gap:6px;justify-content:flex-start}
+.lgs.sm .lg.sm{width:40px;height:40px}
+.ch .nm{font-weight:600;font-size:20px;line-height:1.2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<style>
+.nav{position:sticky;top:0;z-index:30;background:#000;border-bottom:1px solid #111}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 20px/1 var(--serif);letter-spacing:0;white-space:nowrap}
+.logo i{font:700 13px/1 var(--sans);font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--blue);color:#fff;letter-spacing:0}
+.browse{position:relative}
+.browse summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:8px;background:#2a2a2d;font-weight:600;font-size:15px}
+.browse summary::-webkit-details-marker{display:none}
+.browse[open] summary svg{transform:rotate(180deg)}
+.browse ul{position:absolute;top:48px;left:0;list-style:none;margin:0;padding:8px;min-width:220px;background:#1c1c1e;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.6)}
+.browse li a{display:block;padding:10px 12px;border-radius:6px;text-decoration:none;font-size:15px}
+@media (hover:hover){.browse li a:hover{background:#2a2a2d}}
+.nav .sp{margin-left:auto;display:flex;align-items:center;gap:20px}
+.nav .sp>a:not(.btn),.navlink{font:500 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;background:none;border:0;color:var(--ink);cursor:pointer;padding:0}
+.nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+@media(max-width:760px){.nav .sp>a:not(.btn),.navlink{display:none}.logo span{display:none}.nav .btn{padding:0 14px;font-size:14px}}
+</style>
+<style>
+.band{position:relative;min-height:clamp(440px,52vw,620px);border-radius:12px;overflow:hidden;background:#000;display:flex;align-items:center;margin-bottom:clamp(20px,3vw,32px);isolation:isolate}
+.band .bimg{position:absolute;top:0;right:0;height:100%;width:min(60%,700px);object-fit:cover;object-position:50% 18%;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+.band.card .bimg{top:24px;right:24px;height:calc(100% - 48px);width:min(40%,440px);border-radius:12px;object-position:50% 60%;-webkit-mask-image:none;mask-image:none;background:#e9e9e9}
+.band.flip{justify-content:flex-end}
+.band.flip .bimg{right:auto;left:0;object-position:50% 22%;-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 38%);mask-image:linear-gradient(270deg,transparent 0,#000 38%)}
+.band.wide .bimg{width:100%;object-position:70% 40%;-webkit-mask-image:none;mask-image:none}
+.band.wide::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,.05) 80%)}
+.btx{position:relative;max-width:min(540px,52%);padding:clamp(24px,4vw,56px)}
+.eb{margin:0 0 14px;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--sky)}
+.band h2{color:var(--ink);font:600 clamp(36px,4.6vw,60px)/1.04 var(--serif);letter-spacing:-.005em;margin:0 0 16px;text-wrap:balance}
+.bl{color:#e9e8de;font-size:17px;line-height:1.55;margin:0 0 22px;max-width:44ch}
+.band .cta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:760px){.band.card .bimg{top:auto;right:auto;height:auto;width:100%;-webkit-mask-image:none!important;mask-image:none!important;margin-bottom:72px}.band{flex-direction:column;align-items:stretch;min-height:0}.band .bimg{position:relative;width:100%;height:auto;aspect-ratio:4/5;object-position:50% 4%;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 30%);mask-image:linear-gradient(0deg,transparent 0,#000 30%)}.band.wide .bimg{aspect-ratio:16/10;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 30%);mask-image:linear-gradient(0deg,transparent 0,#000 30%)}.band.wide::after{display:none}.btx{max-width:none;padding:0 18px 26px;margin-top:-56px}}
+.bh{margin-bottom:24px}
+.bh h2{color:var(--ink);font:600 clamp(30px,3.6vw,44px)/1.1 var(--serif);letter-spacing:0;margin:0 0 12px;text-wrap:balance}
+.bh .cta{display:flex;flex-wrap:wrap;gap:12px}
+.nxl{display:inline-flex;gap:6px;margin-top:28px;font-weight:600;font-size:15px;color:var(--mute);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#3a3a40}
+@media (hover:hover){.nxl:hover{color:var(--ink)}}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .band.rv .bimg{transform:scale(1.06);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .band.rv.in .bimg{transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .band.rv .bimg{opacity:1;transform:none;transition:none}}
+</style>
+<nav class="nav" aria-label="Main">
+ <div class="wrap">
+  <a class="logo" href="#cv"><i aria-hidden="true">RS</i><span>Reinhard Soma</span></a>
+  <details class="browse"><summary>Browse <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+   <ul><li><a href="#work">Selected work</a></li><li><a href="#learn">How I work</a></li><li><a href="#chapters">Where I've worked</a></li><li><a href="#impact">Impact in numbers</a></li><li><a href="#instructor">About Reinhard</a></li><li><a href="#next">What's next</a></li><li><a href="#speak">Open as speaker</a></li><li><a href="cv.html">Full CV</a></li></ul>
+  </details>
+  <div class="sp"><a href="cv.html">View CV</a><button type="button" class="navlink" data-porto>Full portfolio</button><a class="btn solid" href="https://www.linkedin.com/in/reinhard-soma-sitorus" target="_blank" rel="noopener"><span class="lgx">Get in touch on&nbsp;</span>LinkedIn</a></div>
+ </div>
+</nav>
+
+<style>
+.tr{position:relative;border-radius:12px;overflow:hidden;width:100%;min-height:min(78svh,720px);display:flex;align-items:flex-end;background:#06070a;isolation:isolate}
+.tr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:-2}
+.tr.has3d video{filter:blur(5px) brightness(.62) saturate(.8);transform:scale(1.04)}
+.k3{position:absolute;top:0;right:0;bottom:0;width:58%;z-index:0;pointer-events:none}
+.tr.has3d::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 75% at 88% 8%,oklch(0.45 0.16 264 / .75),transparent 70%),radial-gradient(40% 50% at 70% 100%,oklch(0.3 0.1 264 / .6),transparent 70%);pointer-events:none}
+.k3c{position:absolute;right:76px;bottom:28px;margin:0;display:none;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#dbe6ff;background:rgba(5,8,20,.55);border:1px solid rgba(143,184,255,.35);padding:6px 12px;border-radius:999px}
+.k3c span{width:8px;height:8px;border-radius:50%;background:var(--sky);box-shadow:0 0 10px var(--sky)}
+.tr.has3d .k3c{display:flex}
+.k3 canvas{display:block;width:100%!important;height:100%!important;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.tr::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,6,9,.88) 0%,rgba(5,6,9,.55) 48%,rgba(5,6,9,.12) 78%),linear-gradient(0deg,rgba(5,6,9,.75),transparent 45%)}
+.bn{position:relative;z-index:1;padding:clamp(28px,4vw,56px) clamp(24px,4vw,56px) clamp(84px,7vw,96px);max-width:min(600px,56%)}
+.tr.has3d .bn{max-width:min(560px,50%)}
+@media(max-width:1100px){.tr.has3d .bn{max-width:54%}.k3{width:46%!important}.tr.has3d .k3c{display:none}}
+.bn .role{margin:0 0 8px;font:italic 500 clamp(18px,1.8vw,22px)/1.2 var(--serif);letter-spacing:0;color:var(--ink)}
+.bn h1{font:600 clamp(46px,6vw,84px)/1.02 var(--serif);letter-spacing:-.005em}
+.bn .bar{width:22px;height:3px;background:var(--ink);margin:22px 0}
+.bn h1 span{display:block}
+.bn .lead{font-size:16px;line-height:1.5;color:#e9e8de;margin:0 0 24px;max-width:42ch}
+.bn .with{font-weight:600;font-size:17px;margin:0 0 10px}
+.bn .cta{display:flex;flex-wrap:wrap;gap:12px}
+.bn .light{background:var(--ink);color:#000}
+.bn .ln{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:14px;font-weight:600;color:var(--mute)}
+.bn .ln a{color:var(--ink);text-underline-offset:3px}
+@media (hover:hover){.bn .light:hover{background:var(--sky)}}
+.vbtn{position:absolute;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#000;display:grid;place-items:center;cursor:pointer}
+@media(max-width:760px){.tr{flex-direction:column;align-items:stretch}.tr.has3d .bn{max-width:none}.tr.has3d .k3c{display:none}.k3{bottom:auto;height:56.25vw;width:62%}.tr.has3d::before{bottom:auto;height:56.25vw}.tr{aspect-ratio:auto;min-height:0;background:var(--panel)}.tr video{position:relative;aspect-ratio:16/9;height:auto;z-index:0}.tr::after{display:none}.bn{position:static;max-width:none;padding:22px 18px 26px}.vbtn{top:calc(56.25vw - 64px);bottom:auto;left:12px;right:auto;width:44px;height:44px}}
+</style>
+<header class="sec" id="cv" style="padding-top:clamp(12px,2vw,24px)" aria-label="Introduction">
+ <div class="wrap">
+  <div class="tr">
+   <video id="hero-vid" src="hero-v3.mp4" poster="hero-poster-v3.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+   <div class="bn">
+    <p class="role">Designing strategy, driving impact</p>
+    <h1>Reinhard <span>Soma</span></h1>
+    <div class="bar" aria-hidden="true"></div>
+    <p class="with">Strategic Product (UX/UI) Leader · 10+ years</p>
+    <p class="lead">I turn ambiguous problems into prioritised roadmaps, align users, business and engineering on one outcome, then ship and measure the impact.</p>
+    <div class="cta"><a class="btn light" href="cv.html">View CV</a><button class="btn out" type="button" data-porto>Full portfolio</button></div>
+    <div class="ln"><span>sitorusreinhard30@gmail.com</span><a href="https://www.linkedin.com/in/reinhard-soma-sitorus" target="_blank" rel="noopener">linkedin.com/in/reinhard-soma-sitorus</a></div>
+   </div>
+   <div class="k3" id="k3" aria-hidden="true"></div>
+   <p class="k3c" aria-hidden="true"><span></span>Human-led strategy, AI-powered execution</p>
+   <button class="vbtn" id="vbtn" type="button" aria-label="Pause background motion" aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><g id="vb-pause"><rect x="4" y="3" width="2.5" height="10" rx="1" fill="currentColor"/><rect x="9.5" y="3" width="2.5" height="10" rx="1" fill="currentColor"/></g><path id="vb-play" d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.4-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5z" fill="currentColor" style="display:none"/></svg></button>
+  </div>
+ </div>
+</header>
+
+
+<style>
+.wk .bar2{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.wk .bar2 button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #3a3a40;background:transparent;color:var(--ink);font:600 14px/1 var(--sans);letter-spacing:.02em;cursor:pointer}
+.wk .bar2 button[aria-pressed=true]{background:var(--ink);color:#000;border-color:var(--ink)}
+.wg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.wc{position:relative;background:var(--panel);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.wc[hidden]{display:none}
+.wc .im{aspect-ratio:12/5;background:#111;overflow:hidden}
+.wc .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.wc .cov{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:22px;background:radial-gradient(80% 90% at 85% 10%,oklch(0.45 0.16 264 / .9),transparent 70%),linear-gradient(135deg,#0b1430,#05070d)}
+.wc .cov img{width:56px;height:56px;border-radius:12px}
+.wc .im{position:relative}
+.wc .im img.bgi{position:absolute;inset:0;filter:blur(3px) brightness(.42) saturate(.75)}
+.wc .cov.ov{position:relative;background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,.1) 75%)}
+.wc .cov b{font:600 clamp(28px,3vw,40px)/1.05 var(--serif);letter-spacing:0;color:#fff}
+.wc .cov small{display:block;font:600 13px/1.3 var(--sans);color:var(--sky);margin-bottom:6px;letter-spacing:.04em}
+.wc .tx{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.wc .tg{display:flex;flex-wrap:wrap;gap:6px}
+.wc .tg span{font-size:12px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+.wc h3{font-size:clamp(19px,1.8vw,22px);line-height:1.3}
+.wc p{margin:0;color:#d6d5cc;font-size:15px}
+.wc .mt{color:var(--sky);font-weight:600;font-size:15px}
+.wc .go{margin-top:auto;padding-top:6px;font-weight:600;font-size:15px;display:inline-flex;gap:6px;align-items:center;background:none;border:0;color:var(--ink);cursor:pointer;padding-left:0;text-align:left}
+.wc .go::after{content:"";position:absolute;inset:0}
+.wc .go:focus-visible{outline:none}
+.wc:has(.go:focus-visible){outline:2px solid var(--sky);outline-offset:3px}
+@media (hover:hover){.wc:hover .im img{transform:scale(1.03)}.wc:hover .go{text-decoration:underline;text-underline-offset:3px}}
+.wk .more{display:flex;justify-content:center;margin-top:24px}
+@media(max-width:760px){.wg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec wk" id="work" aria-labelledby="wk-h">
+ <div class="wrap">
+  <div class="rowh"><div><h2 id="wk-h">Outcomes, not outputs.</h2><span class="sub" style="text-decoration:none;color:var(--mute)">10+ years of product work across government, insurtech and FMCG. Each card summarises the problem and, where measured, the result. Full case studies on request.</span></div></div>
+  <div class="bar2" role="group" aria-label="Filter projects"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="gov" aria-pressed="false">Government</button><button type="button" data-f="ins" aria-pressed="false">Insurtech</button><button type="button" data-f="fmcg" aria-pressed="false">FMCG</button><button type="button" data-f="fin" aria-pressed="false">Banking &amp; finance</button><button type="button" data-f="ds" aria-pressed="false">Design systems</button></div>
+  <div class="wg" id="wg"></div>
+  <div class="more"><button class="btn out" type="button" id="wmore" aria-expanded="false">Show all projects</button></div>
+  <a class="nxl" href="#learn">Next: How I work <span aria-hidden="true">↓</span></a>
+ </div>
+</section>
+<style>
+.rowh{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}
+.ctl{display:flex;gap:8px}
+.ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #4a4a4f;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+@media (hover:hover){.ctl button:hover{border-color:var(--ink)}}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:0 0 auto}
+.ls{position:relative;width:clamp(220px,21vw,264px);aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#111;display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
+.ls img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72) contrast(1.1) brightness(.82)}
+.ls::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.6) 42%,transparent 72%)}
+.ls b{position:absolute;z-index:1;top:12px;left:12px;width:28px;height:28px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:14px}
+.ls h3{position:relative;z-index:1;font-size:19px;line-height:1.25;margin:0 0 6px}
+.ls p{position:relative;z-index:1;margin:0;font-size:14px;line-height:1.45;color:#d6d5cc}
+</style>
+<section class="sec" id="learn" aria-labelledby="learn-h">
+ <div class="wrap">
+  <div class="bh"><p class="eb">How I work</p><h2 id="learn-h">From problem to measurable outcome.</h2><p class="bl">Clear PRDs, AI-assisted prototyping, continuous validation and data-informed decisions. AI accelerates delivery; product judgement stays human.</p></div>
+  <div class="rowh"><div><p style="margin:0;font-weight:600">My product development loop</p><a class="sub" href="cv.html#experience">View full CV</a></div><div class="ctl"><button type="button" data-rail="r1" data-dir="-1" aria-label="Previous steps"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" data-rail="r1" data-dir="1" aria-label="Next steps"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></div>
+  <div class="rail" id="r1" tabindex="0" aria-label="How I work, five steps">
+   <article class="ls"><img src="lesson1-v3.jpg" alt="" loading="lazy"><b>1</b><h3>Define the problem in a PRD</h3><p>Problem statement, target users, scope and success metrics, aligned before design starts.</p></article>
+   <article class="ls"><img src="lesson2-v3.jpg" alt="" loading="lazy"><b>2</b><h3>Prototype fast with AI</h3><p>I vibe-code functional prototypes with AI to validate concepts before development starts.</p></article>
+   <article class="ls"><img src="lesson3-v3.jpg" alt="" loading="lazy"><b>3</b><h3>Validate with users</h3><p>Usability tests and A/B experiments de-risk decisions before engineering commits.</p></article>
+   <article class="ls"><img src="lesson4-v3.jpg" alt="" loading="lazy"><b>4</b><h3>Decide with data</h3><p>Metadata, funnels and behavioural data drive prioritisation. AI surfaces patterns; I make the call.</p></article>
+   <article class="ls"><img src="lesson5-v3.jpg" alt="" loading="lazy"><b>5</b><h3>Ship, measure, iterate</h3><p>Post-launch metrics and user feedback feed the backlog and the next PRD.</p></article>
+  </div>
+  <a class="nxl" href="#chapters">Next: Where I've worked <span aria-hidden="true">↓</span></a>
+ </div>
+</section>
+
+
+<style>
+.ch{width:clamp(240px,24vw,300px);border-radius:12px;background:var(--panel);padding:28px 20px 20px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.ch .big{font:700 clamp(34px,3.2vw,44px)/1 var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.ch .big.s{font:600 clamp(32px,3vw,40px)/1.05 var(--serif);text-transform:none;letter-spacing:0}
+.ch .bar{margin:16px auto}
+.ch p{margin:0 0 18px;font-weight:600;font-size:15px;min-height:2.6em}
+.ch .btn{min-height:42px;width:100%;font-size:15px;margin-top:auto}
+</style>
+<section class="sec" id="chapters" aria-labelledby="ch-h">
+ <div class="wrap">
+  <div class="rowh"><div><h2 id="ch-h">Four chapters, one product mindset.</h2><span class="sub" style="text-decoration:none;color:var(--mute)">Government, insurtech, agency and advertising: different markets, the same focus on user value and business outcomes.</span></div><div class="ctl"><button type="button" data-rail="r2" data-dir="-1" aria-label="Previous chapters"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" data-rail="r2" data-dir="1" aria-label="Next chapters"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></div>
+  <div class="rail" id="r2" tabindex="0" aria-label="Chapters"></div>
+  <a class="nxl" href="#impact">Next: Impact <span aria-hidden="true">↓</span></a>
+ </div>
+</section>
+
+<style>
+.fc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.f{position:relative;min-height:300px;border-radius:12px;overflow:hidden;padding:20px;display:flex;flex-direction:column;justify-content:space-between;background:#16181d}
+.f::before{content:"";position:absolute;inset:0;background:var(--g);opacity:.9}
+.f>*{position:relative}
+.f small{font-size:14px;color:#e9e8de}
+.f h3{font-size:clamp(20px,2vw,24px);text-align:center;line-height:1.25}
+.f ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.f li{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
+.cent{text-align:center;margin-bottom:28px}
+.cent h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2}
+@media(max-width:820px){.fc{grid-template-columns:minmax(0,1fr)}.f{min-height:240px}}
+</style>
+
+
+<style>
+.pq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.q{background:var(--panel);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.q strong{font:600 clamp(36px,3.6vw,48px)/1 var(--serif);letter-spacing:0;white-space:nowrap}
+.q strong s{text-decoration:none;font-size:.5em;color:var(--mute);font-family:var(--sans);font-weight:500;margin-right:6px}
+.q p{margin:0;font-size:15px;color:#e9e8de}
+.q small{margin-top:auto;font-size:13px;color:var(--dim)}
+@media(max-width:900px){.pq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="impact" aria-labelledby="imp-h">
+ <div class="wrap">
+  <div class="cent"><h2 id="imp-h">Measured impact.</h2></div>
+  <div class="pq">
+   <div class="q"><strong>200+</strong><p>UX key initiatives delivered in two months.</p><small>GovTech Procurement, July – August 2026</small></div>
+   <div class="q"><strong><s>40 →</s>80</strong><p>Core Web Vitals score through performance-driven UI; Roojai.co.id reached 100.</p><small>Lifepal.co.id</small></div>
+   <div class="q"><strong><s>90% →</s>56%</strong><p>Top-funnel drop rate on car and health qualification journeys.</p><small>Roojai Indonesia</small></div>
+   <div class="q"><strong><s>45% →</s>17%</strong><p>Product page CR1 drop rate, by raising product confidence.</p><small>Lifepal.co.id</small></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ins{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ins figure{margin:0;max-width:440px;justify-self:center;width:100%}
+.ins img{display:block;width:100%;height:auto;aspect-ratio:1000/1200;border-radius:12px}
+.ins figcaption{margin-top:14px}
+.ins figcaption b{display:block;font-size:20px}
+.ins figcaption span{color:var(--mute);font-size:15px}
+.ins .q2{font:600 clamp(24px,2.8vw,34px)/1.3 var(--serif);letter-spacing:0;margin:0 0 20px;text-wrap:balance}
+.ins p{color:#e9e8de;max-width:60ch;margin:0 0 14px}
+.tr4{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tr4 li{background:var(--panel);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.tr4 b{font-size:16px}
+.tr4 span{font-size:14px;color:var(--mute);line-height:1.45}
+@media(max-width:820px){.ins{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tr4{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="instructor" aria-labelledby="ins-h">
+ <div class="wrap ins">
+  <figure><img src="portrait-v3.jpg" width="1000" height="1200" alt="Black-and-white half-body studio portrait of Reinhard Soma on a white card with topographic lines"><figcaption><b>Reinhard Soma, S.Des</b><span>Senior UX Designer &amp; Researcher, GovTech Procurement by Telkom Indonesia</span></figcaption></figure>
+  <div>
+   <p class="eb">About Reinhard</p>
+   <h2 id="ins-h" class="q2">"I lead product direction by aligning user needs, business goals and effective execution."</h2>
+   <p>I started in advertising at Dentsu, moved into product design and research for FMCG, banking and telco brands at SALT, scaled growth and conversion in insurtech at Roojai and Lifepal, and now drive the UX roadmap for Indonesia's government procurement platform.</p><p>Across every role the job is the same: find the real problem, prioritise what matters, and prove the impact with data.</p>
+   <ul class="tr4" aria-label="How people describe working with me">
+    <li><b>Design justice</b><span>Designed for A–B, B–C and C–D class mothers: different segments, different data, different features.</span></li>
+    <li><b>Positive energy &amp; leadership</b><span>Mentored 4 designers and led winning tender pitches.</span></li>
+    <li><b>Independent &amp; team player</b><span>Cross-functional alignment across 200+ key initiatives.</span></li>
+    <li><b>Fast, adaptive learner</b><span>200+ initiatives delivered in two months, with continuous upskilling.</span></li>
+   </ul>
+   <a class="nxl" href="#next">Next: What's next <span aria-hidden="true">↓</span></a>
+  </div>
+ </div>
+</section>
+
+
+<style>
+.btn.light{background:var(--ink);color:#000}
+@media (hover:hover){.btn.light:hover{background:var(--sky)}}
+</style>
+<style>
+.nx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,32px);align-items:start}
+.nx h2,.sp2 h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2;margin-bottom:12px}
+.nx .lede,.sp2 .lede{color:#e9e8de;max-width:56ch;margin:0 0 20px}
+.nx ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.nx li{background:var(--panel);border-radius:12px;padding:16px 18px}
+.nx li b{display:block;font-size:16px;margin-bottom:4px}
+.nx li span{font-size:14px;color:var(--mute)}
+.urg{background:radial-gradient(90% 100% at 100% 0%,oklch(0.45 0.16 264 / .55),transparent 70%),var(--panel);border-radius:12px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px}
+.urg .pill2{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#dbe6ff;border:1px solid rgba(143,184,255,.35);padding:6px 12px;border-radius:999px}
+.urg .pill2 i{width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.urg h3{font:600 clamp(22px,2.4vw,28px)/1.25 var(--serif);letter-spacing:0}
+.urg p{margin:0;color:#e9e8de}
+.urg .cta,.sp2 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.tp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:8px 0 24px}
+.tp article{background:var(--panel);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.tp small{font-size:13px;font-weight:600;color:var(--sky)}
+.tp h3{font-size:18px;line-height:1.3}
+.tp p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.nx{grid-template-columns:minmax(0,1fr)}.tp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tp{grid-template-columns:minmax(0,1fr)}}
+.ft{border-top:1px solid #1d1d20;color:var(--mute);font-size:14px}
+.ft a{color:var(--ink)}
+.ft .top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,32px);align-items:center;padding-block:clamp(32px,5vw,56px)}
+.ft .top img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 18%;filter:grayscale(1)}
+.ft .tag{font:italic 600 clamp(24px,3vw,36px)/1.2 var(--serif);color:var(--ink);margin:0 0 6px}
+.ft .who{margin:0}
+.ft .cta{display:flex;flex-wrap:wrap;gap:12px}
+.ft .bot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-block:20px;border-top:1px solid #1d1d20}
+@media(max-width:820px){.ft .top{grid-template-columns:auto minmax(0,1fr)}.ft .cta{grid-column:1/-1}}
+</style>
+<section class="sec" id="next" aria-labelledby="nx-h">
+ <div class="wrap"><div class="bh"><p class="eb">What's next</p><h2 id="nx-h">Next: product leadership with business acumen.</h2><p class="bl">Design and research get me to the right problem. Next, I'm strengthening the commercial side, so the products I lead grow sustainably.</p></div></div>
+ <div class="wrap nx">
+  <div>
+   <p class="lede" style="font-weight:600;color:var(--ink)">Focus areas:</p>
+   <ul>
+    <li><b>Digital marketing &amp; branding</b><span>Linking product experience to acquisition, positioning and brand.</span></li>
+    <li><b>Mini MBA</b><span>Business models and strategy for product decisions.</span></li>
+    <li><b>Data fluency</b><span>Excel and analytics skills to support roadmap decisions.</span></li>
+    <li><b>All-around product player</b><span>Discovery, design, delivery and growth across the full product lifecycle.</span></li>
+   </ul>
+  </div>
+  <aside class="urg" aria-labelledby="urg-h">
+   <span class="pill2"><i aria-hidden="true"></i>Open to talk</span>
+   <h3 id="urg-h">Have a complex product problem? Let's talk.</h3>
+   <p>My experience spans government, insurance and other regulated products, where user needs, business goals and delivery must align. Tell me about yours.</p>
+   <div class="cta"><a class="btn light" href="https://www.linkedin.com/in/reinhard-soma-sitorus" target="_blank" rel="noopener">Get in touch on LinkedIn</a><button class="btn out" type="button" data-porto>Request full CV &amp; portfolio</button></div>
+  </aside>
+ </div>
+</section>
+
+<section class="sec sp2" id="speak" aria-labelledby="sp-h">
+ <div class="wrap">
+<div class="band card"><img class="bimg" src="ph-speak4.jpg" alt="Black-and-white photo of Reinhard Soma in a dark suit, seated on a chair with legs crossed" loading="lazy"><div class="btx"><p class="eb">Open as speaker</p><h2 id="sp-h">Talks on product, research and AI.</h2><p class="bl">For campuses, design communities and company events. Practical sessions built on real projects and real metrics.</p><div class="cta"><button class="btn light" type="button" data-porto="speak">Invite me to speak</button></div></div></div>
+  <p class="lede" style="font-weight:600;color:var(--ink)">Topics I can bring:</p>
+  <div class="tp">
+   <article><small>Research</small><h3>From ambiguity to validated insight</h3><p>Fast, mid- and long-term research matched to scope and deadline.</p></article>
+   <article><small>GovTech</small><h3>Product design for public procurement</h3><p>What changes when your users are buyers, sellers and regulators.</p></article>
+   <article><small>AI</small><h3>Human-led strategy, AI-powered execution</h3><p>Where AI speeds up design work, and where people still decide.</p></article>
+   <article><small>Design justice</small><h3>One country, many users</h3><p>Designing for Indonesia's A–D class mothers: different data, different features.</p></article>
+  </div>
+  <a class="nxl" href="#contact">Next: Contact <span aria-hidden="true">↓</span></a>
+ </div>
+</section>
+
+<footer class="ft" id="contact">
+ <div class="wrap" style="padding-top:clamp(24px,4vw,48px)"><div class="band flip"><img class="bimg" src="ph-contact3.jpg" alt="Black-and-white photo of Reinhard Soma in a black polo, arms crossed, looking to the side and smiling" loading="lazy"><div class="btx"><p class="eb">Contact</p><h2 id="ct-h">Let's discuss your product.</h2><p class="bl">Fastest response on LinkedIn; WhatsApp works too. Happy to discuss product strategy, UX research or your next roadmap.</p><div class="cta"><a class="btn light" href="https://www.linkedin.com/in/reinhard-soma-sitorus" target="_blank" rel="noopener">Get in touch on LinkedIn</a><button class="btn out" type="button" data-porto>Request full CV &amp; portfolio</button></div><p class="who" style="margin-top:18px;color:var(--mute)">sitorusreinhard30@gmail.com</p></div></div></div>
+ <div class="wrap bot"><span>© 2026 Reinhard Soma · Indonesia</span><a href="#cv">Back to the top <span aria-hidden="true">↑</span></a></div>
+</footer>
+
+
+<style>
+.dlg{border:1px solid var(--line);max-height:calc(100svh - 32px);overflow:auto;overscroll-behavior:contain;border-radius:12px;padding:0;max-width:min(440px,calc(100vw - 32px));background:#fff;color:#111}
+.dlg::backdrop{background:rgba(0,0,0,.7)}
+.dlg .in{padding:28px;text-align:center}
+.dlg .pill{display:inline-block;background:var(--sky);color:#0b1530;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.dlg h3{font:600 26px/1.2 var(--serif);letter-spacing:0;margin-bottom:12px}
+.dlg p{margin:0 0 20px;color:#444}
+.dlg .cta{display:flex;flex-direction:column;gap:10px}
+.dlg .wa{background:#111;color:#fff}
+.dlg .cta .btn{width:100%}
+.dlg .alt{margin:16px 0 0;font-size:13px;color:#666}
+.dx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:#111;display:grid;place-items:center;cursor:pointer}
+.dlg{position:fixed}
+@media (hover:hover){.dlg .wa:hover{background:#333}.dx:hover{background:#f0f0f0}}
+@media print{.k3{display:none}@page{size:A4;margin:12mm}:root{--bg:#fff;--ink:#111;--mute:#555;--panel:#fff;--card:#fff;--line:#ddd}body{background:#fff;color:#111;font-size:11.5px}.nav,.ctl,#learn,#chapters,.go .cta,.dlg,.tools,.tr video,.vbtn,.bn .cta{display:none!important}.tr{aspect-ratio:auto;min-height:0;max-height:none;background:none}.tr::after{display:none}.bn{position:static;max-width:none;padding:0}.bn .lead,.bn .ln{color:#222}.bar{margin:10px 0;background:#111}.lp ul,.q p,.ins p{color:#222}.lp details{break-inside:avoid;border:1px solid #ddd}.lp .bd{display:block}.q,.skg div{border:1px solid #ddd;break-inside:avoid}.ins img{max-width:200px}.sec{padding:12px 0}}
+</style>
+<dialog class="dlg" id="porto-dlg" aria-labelledby="porto-t">
+ <button class="dx" type="button" id="dlg-x" aria-label="Close">
+  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+ </button>
+ <div class="in">
+  <span class="pill" id="porto-pill">Shared on request</span>
+  <h3 id="porto-t">Get the full CV &amp; portfolio</h3>
+  <p id="porto-p">To protect every company's strategy, I share the full CV and case studies personally. Ask me on LinkedIn or WhatsApp :)</p>
+  <div class="cta">
+   <a class="btn solid" href="https://www.linkedin.com/in/reinhard-soma-sitorus" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>Message on LinkedIn</a>
+   <a class="btn wa" id="porto-wa" href="https://wa.me/6287880118038?text=Hi%20Reinhard%2C%20I%27d%20like%20to%20request%20your%20full%20CV%20and%20portfolio." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>Message on WhatsApp</a>
+  </div>
+  <p class="alt">WhatsApp: +62 8788-011-8038 · LinkedIn: reinhard-soma-sitorus</p>
+ </div>
+</dialog>
+
+<script>
+{
+const put=(id,h)=>{const e=document.getElementById(id);if(e)e.innerHTML=h};
+const JOBS=[
+ {when:"Jul 2026 – Present",co:"PT. Infomedia Nusantara (GovTech Procurement by Telkom Indonesia)",role:"Senior User Experience Designer & Researcher",
+  a:["Delivered 200+ UX key initiatives in 2 months (July – August 2026).",
+     "Established an efficient UX research execution framework (fast-, mid- and long-term research), enabling user impact through validation research and vibe-coding matched to each key initiative's scope, complexity, delivery timeline and business impact.",
+     "Bridged UX design, engineering and research, translating validated user insights into feasible design and technical requirements while aligning cross-team priorities, accelerating decision-making across 200+ key initiatives.",
+     "Assessed and flagged data privacy, security and regulatory risks in research and design work, keeping the team compliant with government standards."],
+  l:["Lead the daily UX enhancement roadmap backlog for Katalog.INAPROC.id (LKPP government procurement platform) across Seller, Buyer, Admin and Super Admin tribes.",
+     "Develop project proposals and pitch materials for LKPP tenders, including SPSE, SiRUP and other government digital transformation initiatives.",
+     "Initiated new high-impact UX key initiatives to optimise critical Seller and Buyer journeys on Katalog.INAPROC.id through usability testing, data, behavioural and technical insight, reducing friction and improving operational efficiency."]},
+ {when:"Jun 2022 – Present",co:"PT. Roojai Insurance Agent (Roojai Indonesia)",role:"Senior User Experience Designer & Researcher, Growth & Conversion",
+  a:["Improved Core Web Vitals from 40 to 80 (Lifepal.co.id) and reached 100 (Roojai.co.id) through performance-driven UI optimisation (LCP, INP, CLS, FCP, TTFB).",
+     "Led the launch of Family Health Insurance (Roojai.co.id) with under 1% drop rate per qualification step, turning complex business logic into a seamless flow.",
+     "Reduced top-funnel drop rate from 90% to 56% on car & health qualification journeys with user-centred design and SEO-driven content.",
+     "Fixed a misread product: Hotjar showed users first took Roojai.co.id for a loan service; reworked homepage communication as the main entry point.",
+     "Cut product/king page CR1 drop rate from 45% to 17% (Lifepal.co.id) by raising product confidence."],
+  l:["Led cross-functional work with IT, C-level and Growth SEO/SEM teams to lift CR1 and Core Web Vitals using IDIs, search-intent data, Hotjar, NPS, heuristic evaluation, IPSOS market research and multivariate A/B tests.",
+     "Established a scalable multi-brand design system for Roojai.co.id, Lifepal.co.id, Roojai.com and mrkumka.com, aligned with business, legal and SEO requirements.",
+     "Turned insights into actionable tasks with Jobs-To-Be-Done, managing agile delivery through versioned PRD/BRD documentation."]},
+ {when:"Jan 2017 – May 2022",co:"PT Ako Media Asia (SALT Indonesia), tech agency, Red Asia Group",role:"Senior UI/UX Designer & Researcher, product-oriented role",
+  a:["Led winning tender pitch decks with Account and IT teams for Gudang Garam (Suryanation.id), Telkomsel (T-Bike, Moodah/Orbit), Bank BCA (BCA Life), Avoskin, Labore Skin Expert, Unilever (Pond's Men, Sunsilk) and Danone (Generasimaju.co.id)."],
+  l:["Mentored 4 junior designers (2 UI, 2 UX/research), raising design quality and delivery efficiency.",
+     "Designed behaviour-driven loyalty and e-commerce point ecosystems across segments, e.g. Generasi Maju (C–D class mothers), Nutriclub (A–B), Bebeclub (B–C), Pond's Men and Paseo.",
+     "Built scaled design workflows, translating complex business requirements into structures, user flows and high-fidelity prototypes (Figma, Adobe XD, Zeplin, PowerPoint).",
+     "Collaborated with project managers, IT managers and business analysts to ensure technical feasibility and seamless design handovers on large-scale projects.",
+     "Maintained end-to-end UI/UX delivery for high-profile clients including Danone, Telkomsel, Unilever, Gudang Garam and Bank BCA, driving platform engagement and conversion through data-driven design."]},
+ {when:"Sep 2015 – Feb 2016",co:"Dentsu Indonesia (advertising agency)",role:"Junior Art Director, Internship",
+  a:["Supported the Creative Director on TVC ideation for Gatsby, Honda Blade, Biogesic and Honda Beat Pop.",
+     "Worked with Senior Art Directors on booklets (Honda Blade, Honda Beat Pop), magazine ads (Biogesic, Enervon-C), Gatsby TVC moodboards and storyboards, and a high-pressure Honda CBR pitch booklet."],l:[]}
+];
+const SK=[
+ {h:"Product management & strategy",p:"Product discovery, concept testing, roadmap planning, feature prioritisation, sprint planning, backlog grooming, PRD/BRD, stakeholder management, Agile, JTBD, A/B experimentation, evidence-based decisions."},
+ {h:"Research",p:"Ethnographic field studies, participatory research and design, qualitative and quantitative observation, market research alignment."},
+ {h:"Design",p:"Design justice, iOS and Android apps, adaptive and responsive web, prototyping, scalable design systems, Core Web Vitals-friendly UI, SEO and search-intent-led design, service design, digital brand activation, vibe-coding and HTML repositories."},
+ {h:"Inclusive growth",p:"Accessibility (a11y) initiatives and well-kept design systems so products stay consistent and usable for everyone; Core Web Vitals work for performance, SEO ranking and engagement."}
+];
+const CERT=[
+ {h:"Interaction Design Foundation (lifetime membership)",i:[["UX Management: Strategy & Tactics","Sep 2025"],["User Research: Methods and Best Practices","Dec 2025"],["Leadership Lessons for Designers","2025"]]},
+ {h:"Awwwards Academy",i:[["Art Direction & Design Leadership","Jul 2021"],["Design System 3.0","Jun 2021"],["Motion in UI Design","Jun 2021"],["Product Thinking Approach","Sep 2021"],["SEO Basics: Content, AI and Growth Planning","2026"]]},
+ {h:"Giza Lab (Mentify)",i:[["Interaction Design","Mar 2021"],["Qualitative UX Research","Feb 2022"],["Quantitative UX Research","Jun 2022"]]},
+ {h:"Insan Desain · Udemy · Enterfine",i:[["Kelas Laut UX Research #1","Jan 2023"],["Product Management 101","2020"],["Designing for Accessibility (WCAG 2.2)","2020"],["Microsoft Excel: Foundation to Mastery",""]]}
+];
+
+const LOGOS=[["logo-govtech.png"],["logo-roojai.png","logo-lifepal.png"],["logo-salt.png"],["logo-dentsu.png"]],LNAME=[["GovTech Procurement by Telkom Indonesia"],["Roojai","Lifepal"],["SALT Indonesia"],["Dentsu"]];
+const logos=(i,cls,sz)=>`<span class="lgs ${cls}">${LOGOS[i].map((src,k)=>`<img class="lg ${cls}" src="${src}" alt="${LNAME[i][k]} logo" width="${sz}" height="${sz}">`).join("")}</span>`;
+const TAGS=[["Katalog.INAPROC.id","LKPP","SPSE","SiRUP","AI implementation"],["Roojai.co.id","Lifepal.co.id","Roojai.com","mrkumka.com","Design system"],["Danone","Telkomsel","Unilever","Bank BCA","Gudang Garam","Avoskin"],["Honda","Gatsby","Biogesic","Enervon-C"]];
+const chev='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+put("jobs",JOBS.map((j,i)=>`<details id="job${i}"${i===0?" open":""}><summary>${logos(i,"sm",44)}<div><h3>${j.role}</h3><div class="co">${j.co}</div></div><time>${j.when}</time>${chev}</summary><div class="bd"><h4>${j.l.length?"Key achievements":"What I did"}</h4><ul>${j.a.map(x=>`<li>${x}</li>`).join("")}</ul>${j.l.length?`<h4>Leadership &amp; process</h4><ul>${j.l.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}<div class="chips">${TAGS[i].map(t=>`<span>${t}</span>`).join("")}</div></div></details>`).join(""));
+
+const CH=[["GovTech Procurement","Senior UX Designer & Researcher",""],["Roojai & Lifepal Indonesia","Growth & conversion design",""],["SALT Indonesia","Senior UI/UX Designer & Researcher",""],["Dentsu Indonesia","Junior Art Director, internship",""]];
+put("r2",CH.map(([n,r,s],i)=>`<article class="ch">${logos(i,"",72)}<div class="nm">${n}</div><div class="bar" aria-hidden="true"></div><p>${r}</p><a class="btn out" href="cv.html#job${i}">View chapter</a></article>`).join(""));
+document.querySelectorAll("[data-open]").forEach(a=>a.addEventListener("click",()=>{const d=document.getElementById(a.dataset.open);if(d)d.open=true}));
+
+const ini=h=>h.split(/[^A-Za-z]+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase();
+put("r3",CERT.map(c=>`<article class="cs"><i aria-hidden="true">${ini(c.h)}</i><h3>${c.h}</h3><ul>${c.i.map(([n,d])=>`<li>${n}${d?`<span>${d}</span>`:""}</li>`).join("")}</ul></article>`).join(""));
+put("skills-grid",SK.map(s=>`<div><h3>${s.h}</h3><p>${s.p}</p></div>`).join(""));
+put("tools",["Figma","Figma Make","FigJam","Framer","Webflow","Miro","Whimsical","Maze","Google Analytics 4","Mixpanel","Hotjar","Jira","Trello","Notion","Microsoft Office","Google Forms","Midjourney","Claude AI","Statista","Kalodata"].map(t=>`<span>${t}</span>`).join(""));
+
+document.querySelectorAll(".ctl button").forEach(b=>b.addEventListener("click",()=>{const r=document.getElementById(b.dataset.rail);const card=r.firstElementChild;const step=card?card.getBoundingClientRect().width+16:300;r.scrollBy({left:step*Number(b.dataset.dir),behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}));
+document.querySelectorAll(".rail").forEach(r=>r.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();r.scrollBy({left:(e.key==="ArrowRight"?1:-1)*260})}}));
+document.querySelectorAll(".browse a").forEach(a=>a.addEventListener("click",()=>a.closest("details").open=false));
+
+const vid=document.getElementById("hero-vid"),vb=document.getElementById("vbtn");
+if(vid&&vb){
+const rm=window.matchMedia("(prefers-reduced-motion: reduce)");
+const setBtn=()=>{const p=vid.paused;vb.setAttribute("aria-label",p?"Play background motion":"Pause background motion");vb.setAttribute("aria-pressed",String(p));document.getElementById("vb-pause").style.display=p?"none":"";document.getElementById("vb-play").style.display=p?"":"none"};
+if(!rm.matches&&"IntersectionObserver" in window){const vio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&!vid.dataset.user){vid.play().catch(()=>{})}else if(!e.isIntersecting){vid.pause()}})},{threshold:.35});vio.observe(vid)}
+setBtn();vid.addEventListener("play",setBtn);vid.addEventListener("pause",setBtn);
+vb.addEventListener("click",()=>{if(vid.paused){delete vid.dataset.user;vid.play().catch(()=>{})}else{vid.dataset.user="1";vid.pause()}});
+}
+
+
+const WORK=[
+ {f:"gov",cov:["logo-govtech.png","Katalog.INAPROC.id"],tags:["GovTech Procurement","Service design","AI"],t:"Designing a three-layer AI curation flow for product requests",h:"AI-assisted curation",d:"A curation flow for sellers' new product and variant requests: validation in the seller form, batched AI curation, then curator review, designed for request volumes in the thousands.",m:"Government e-catalogue, 2026"},
+ {f:"gov",cov:["logo-govtech.png","Katalog.INAPROC.id"],tags:["GovTech Procurement","UX design","PRD"],t:"Prioritising SIBI price-data updates into phased iterations",h:"Phased delivery scope",d:"An update flow for book price (HET) data on the government e-catalogue, with scope split into two iterations to fit the delivery timeline.",m:"Government e-catalogue, 2026"},
+ {f:"ins",img:"work-roojai.jpg",tags:["Roojai.co.id","UX research","A/B test"],t:"Cutting top-funnel drop-off on insurance qualification journeys",h:"Drop-off 90% → 56%",d:"Usability tests, click tracking and live A/B tests on car and health plan selection for an insurtech platform.",m:"Top-funnel drop rate 90% → 56%"},
+ {f:"ins",img:"work-lifepal.jpg",tags:["Lifepal.co.id","Growth","A/B test"],t:"Reducing CR1 drop-off on Lifepal product pages through data-driven experiments",h:"CR1 drop 45% → 17%",d:"Funnel data by field and generation pointed to where users bounced; UI changes were tested with IT and growth teams.",m:"Product page CR1 drop rate 45% → 17%"},
+ {f:"ds ins",img:"work-designsystem.jpg",tags:["Roojai & Lifepal","Design system"],t:"Scaling four brands on one multi-brand design system",h:"One system, four brands",d:"Design tokens, basic components, UI kits and documentation shared across Roojai.co.id, Lifepal.co.id, Roojai.com and mrkumka.com.",m:"4 brands, one system"},
+ {f:"fmcg",img:"work-nutriclub.jpg",tags:["Nutriclub · Danone","UX research","UI/UX"],t:"Redesigning a content-based loyalty program for A–B class moms",h:"Content-led loyalty",d:"Revamped Nutriclub's loyalty mechanism around learn, earn and experience, over nine months with research and design.",m:"Baseline test: 0% of users completed a reward redemption"},
+ {f:"fmcg",img:"work-sgm.jpg",tags:["Generasi Maju · Danone","UX research"],t:"Discovery on voucher and product pages for C–D class moms",h:"Discovery for voucher conversion",d:"Research into pain points and opportunities in SGM's voucher flow to support website sales goals.",m:"May – June 2021"},
+ {f:"fmcg",img:"work-bhineka.jpg",tags:["Unilever","Dashboard","Data viz"],t:"Digitising Unilever's supply-chain proposal workflow",h:"From manual workflow to web app",d:"Turned a manual production and innovation proposal workflow into a web app for Unilever's supply chain teams.",m:"May – October 2019"},
+ {f:"fin",img:"work-bcalife.jpg",tags:["BCA Life","Mobile app","iOS & Android"],t:"Concept for an insurance and lifestyle super app",h:"Super-app concept",d:"Foundational research and mobile UI for an app combining insurance education, finance and health.",m:"Mobile UI design"},
+ {f:"fin",img:"work-fif.jpg",tags:["FIF Group","Website revamp"],t:"Unifying FIF Group's business units in one website",h:"One brand, many business units",d:"A restructured sitemap and fresh UI so FIF Group's business units read as one, for a C–D market of motorcycle credit users.",m:"Pitch, 1 week"},
+ {f:"ds",img:"work-suryanation.jpg",tags:["Suryanation · Gudang Garam","Design system"],t:"Design system for a responsive motorcycle event website",h:"Scalable event design system",d:"A responsive event website with atoms, molecules, components and sections.",m:"May – June 2021"},
+ {f:"fmcg",img:"work-labore.jpg",tags:["Labore Skin Expert","Website"],t:"Customer website for a skincare brand",h:"Skincare customer website",d:"UI and UX design for Labore's customer website.",m:"2 weeks"}
+];
+const FEAT=6;let showAll=false,filt="all";
+const card=(w,i)=>`<article class="wc" data-f="${w.f}" data-i="${i}"><div class="im">${w.img?`<img class="bgi" src="${w.img}" alt="" loading="lazy" width="1080" height="450"><div class="cov ov"><span></span><div><small>${w.tags[0]}</small><b>${w.h}</b></div></div>`:`<div class="cov"><img src="${w.cov[0]}" alt=""><div><small>${w.cov[1]}</small><b>${w.h}</b></div></div>`}</div><div class="tx"><div class="tg">${w.tags.map(t=>`<span>${t}</span>`).join("")}</div><h3>${w.t}</h3><p>${w.d}</p><span class="mt">${w.m}</span><button class="go" type="button" data-porto>Ask for the full case <span aria-hidden="true">→</span></button></div></article>`;
+put("wg",WORK.map(card).join(""));
+const applyW=()=>{let shown=0;document.querySelectorAll("#wg .wc").forEach(c=>{const ok=filt==="all"||c.dataset.f.split(" ").includes(filt);const vis=ok&&(showAll||filt!=="all"||shown<FEAT);c.hidden=!vis;if(vis)shown++});const m=document.getElementById("wmore");if(m){m.parentElement.hidden=filt!=="all";m.textContent=showAll?"Show fewer projects":"Show all "+WORK.length+" projects";m.setAttribute("aria-expanded",String(showAll))}};
+document.querySelectorAll(".bar2 button").forEach(b=>b.addEventListener("click",()=>{filt=b.dataset.f;document.querySelectorAll(".bar2 button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));applyW()}));
+const wm=document.getElementById("wmore");if(wm)wm.addEventListener("click",()=>{showAll=!showAll;applyW()});
+if(document.getElementById("wg"))applyW();
+const dlg=document.getElementById("porto-dlg");
+const WA="https://wa.me/6287880118038?text=",DM={porto:["Shared on request","Get the full CV & portfolio","To protect every company's strategy, I share the full CV and case studies personally. Ask me on LinkedIn or WhatsApp :)","Hi Reinhard, I'd like to request your full CV and portfolio."],speak:["Speaking","Invite me to speak","Tell me the event, audience, date and topic you have in mind. I reply fastest on LinkedIn or WhatsApp.","Hi Reinhard, I'd like to invite you to speak at our event."]};
+document.querySelectorAll("[data-porto]").forEach(b=>b.addEventListener("click",()=>{const m=DM[b.dataset.porto==="speak"?"speak":"porto"];document.getElementById("porto-pill").textContent=m[0];document.getElementById("porto-t").textContent=m[1];document.getElementById("porto-p").textContent=m[2];document.getElementById("porto-wa").href=WA+encodeURIComponent(m[3]);if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}));
+document.getElementById("dlg-x").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+
+{const rmq=window.matchMedia("(prefers-reduced-motion: reduce)");
+ const els=[...document.querySelectorAll(".band,.wc,.q,.ch,.ls,.tp article,.tr4 li,.nx li,.urg,.ins figure")];
+ els.forEach(e=>{const sib=[...e.parentElement.children].indexOf(e);e.style.setProperty("--d",Math.min(sib,5)*80+"ms");e.classList.add("rv")});
+ if("IntersectionObserver" in window&&!rmq.matches){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});els.forEach(e=>io.observe(e));}else els.forEach(e=>e.classList.add("in"));
+ document.querySelectorAll(".bvid").forEach(v=>{if(rmq.matches||!("IntersectionObserver" in window))return;new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.3}).observe(v)});
+}
+window.addEventListener("beforeprint",()=>document.querySelectorAll("#jobs details").forEach(d=>d.open=true));
+}
+const h=location.hash.slice(1);if(/^job\d$/.test(h)){const d=document.getElementById(h);if(d){d.open=true;setTimeout(()=>d.scrollIntoView(),60)}}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const host=document.getElementById("k3"),tr=host&&host.closest(".tr");
+let ok=false;try{const c=document.createElement("canvas");ok=!!(window.WebGLRenderingContext&&(c.getContext("webgl")||c.getContext("experimental-webgl")))}catch(e){}
+if(host&&window.THREE&&ok){
+ tr.classList.add("has3d");
+ const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.82;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.physicallyCorrectLights=false;
+ host.appendChild(R.domElement);
+ const S=new THREE.Scene();S.fog=new THREE.Fog(0x070d20,10,24);
+ // studio environment for reflections: dark room with soft boxes
+ const envS=new THREE.Scene();envS.add(new THREE.Mesh(new THREE.BoxGeometry(30,30,30),new THREE.MeshBasicMaterial({color:0x060a16,side:THREE.BackSide})));
+ const box=(w,h,c,x,y,z,ry,rx)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:c,side:THREE.DoubleSide}));m.position.set(x,y,z);m.rotation.set(rx||0,ry||0,0);envS.add(m)};
+ box(12,4,0xffffff,0,13,0,0,Math.PI/2);box(3,10,0x6f9bff,12,4,-4,-Math.PI/2);box(3,8,0xc9d8ff,-12,4,2,Math.PI/2);box(8,2,0x9fb9ff,0,3,-14,0);
+ const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(envS,.04).texture;
+ const C=new THREE.PerspectiveCamera(30,1,.1,100);
+ const V=(a)=>a.map(([x,y])=>new THREE.Vector2(x,y));
+ const KING=V([[0,0],[1.25,0],[1.3,.08],[1.28,.2],[1.05,.28],[1.1,.4],[.95,.5],[.72,.62],[.6,.9],[.52,1.4],[.47,1.95],[.5,2.25],[.78,2.38],[.8,2.48],[.55,2.56],[.6,2.72],[.72,3.05],[.78,3.22],[.7,3.32],[.35,3.4],[0,3.42]]);
+ const QUEEN=V([[0,0],[1.2,0],[1.25,.08],[1.22,.2],[1,.28],[1.05,.4],[.9,.5],[.68,.62],[.56,.9],[.48,1.4],[.43,1.9],[.46,2.15],[.72,2.28],[.74,2.38],[.5,2.46],[.56,2.62],[.78,3.0],[.62,3.08],[.3,3.12],[.2,3.2],[0,3.22]]);
+ const PAWN=V([[0,0],[1,0],[1.04,.08],[1,.2],[.8,.28],[.84,.38],[.62,.5],[.42,.8],[.36,1.2],[.56,1.3],[.58,1.38],[.36,1.44],[.46,1.62],[.5,1.85],[.42,2.05],[.22,2.18],[0,2.2]]);
+ const mat=new THREE.MeshPhysicalMaterial({color:0x08102a,metalness:.2,roughness:.28,clearcoat:1,clearcoatRoughness:.12,envMapIntensity:1.3});
+ const mk=(prof,top)=>{const g=new THREE.Group();g.add(new THREE.Mesh(new THREE.LatheGeometry(prof,128),mat));
+  if(top==="cross"){const v=new THREE.Mesh(new THREE.BoxGeometry(.18,.72,.18),mat);v.position.y=3.76;const h=new THREE.Mesh(new THREE.BoxGeometry(.56,.17,.18),mat);h.position.y=3.84;g.add(v,h)}
+  if(top==="crown"){for(let i=0;i<8;i++){const b=new THREE.Mesh(new THREE.SphereGeometry(.09,16,12),mat);const a=i/8*Math.PI*2;b.position.set(Math.cos(a)*.7,3.05,Math.sin(a)*.7);g.add(b)}const t=new THREE.Mesh(new THREE.SphereGeometry(.14,20,16),mat);t.position.y=3.34;g.add(t)}
+  return g};
+ const king=mk(KING,"cross");king.scale.setScalar(1.3);S.add(king);
+ king.traverse(o=>{if(o.isMesh){o.material=new THREE.MeshPhysicalMaterial({color:0x050b1c,metalness:.3,roughness:.18,clearcoat:1,clearcoatRoughness:.05,envMapIntensity:1.4,emissive:0x0b1f5c,emissiveIntensity:.12});
+  o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry,8),new THREE.LineBasicMaterial({color:0x9ec0ff,transparent:true,opacity:.75,blending:THREE.AdditiveBlending,depthWrite:false,fog:false})))}});
+ const grid=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.LatheGeometry(KING,18),1),new THREE.LineBasicMaterial({color:0x6f9bff,transparent:true,opacity:.35,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));grid.scale.setScalar(1.005);king.add(grid);
+ const scan=new THREE.Mesh(new THREE.TorusGeometry(1,.018,8,96),new THREE.MeshBasicMaterial({color:0xcfe0ff,transparent:true,opacity:.9,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));scan.rotation.x=Math.PI/2;S.add(scan);
+ const KR=KING.map(v=>[v.x*1.3,v.y*1.3]);const radAt=h=>{for(let i=1;i<KR.length;i++){if(KR[i][1]>=h){const a=KR[i-1],b=KR[i],u=(h-a[1])/((b[1]-a[1])||1);return a[0]+(b[0]-a[0])*u}}return .2};
+ const scanAt=t=>{const H=4.4,h=((t*.45)%1)*H;scan.position.set(king.position.x,h,king.position.z);const r=Math.max(.25,radAt(Math.min(h,4.4))+.06);scan.scale.set(r,r,1);scan.material.opacity=.9*Math.sin(Math.PI*h/H)};
+ // rising data particles
+ const PN=160,pp=new Float32Array(PN*3),pv=[];for(let i=0;i<PN;i++){const a=Math.random()*6.283,r=1.6+Math.random()*5;pp[i*3]=Math.cos(a)*r+1;pp[i*3+1]=Math.random()*6;pp[i*3+2]=Math.sin(a)*r-3;pv.push(.25+Math.random()*.5)}
+ const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pp,3));
+ const parts=new THREE.Points(pg,new THREE.PointsMaterial({color:0x8fb8ff,size:.05,transparent:true,opacity:.8,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));S.add(parts);
+ const rise=dt=>{for(let i=0;i<PN;i++){pp[i*3+1]+=pv[i]*dt;if(pp[i*3+1]>6.5)pp[i*3+1]=0}pg.attributes.position.needsUpdate=true};
+ const queen=mk(QUEEN,"crown");queen.position.set(-2,0,-6);queen.scale.setScalar(1.15);S.add(queen);
+ const pawn=mk(PAWN);pawn.position.set(4,0,-6);S.add(pawn);
+ [king,queen,pawn].forEach(g=>g.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}}));
+ // chessboard: dark lacquered squares that fade into the fog
+ const cv=document.createElement('canvas');cv.width=cv.height=512;const cx2=cv.getContext('2d');for(let i=0;i<8;i++)for(let j=0;j<8;j++){cx2.fillStyle=(i+j)%2?'#0b1430':'#04070f';cx2.fillRect(i*64,j*64,64,64)}cx2.strokeStyle='rgba(120,165,255,.85)';cx2.lineWidth=2;for(let k=0;k<=8;k++){cx2.beginPath();cx2.moveTo(k*64,0);cx2.lineTo(k*64,512);cx2.stroke();cx2.beginPath();cx2.moveTo(0,k*64);cx2.lineTo(512,k*64);cx2.stroke()}cx2.strokeStyle='rgba(120,165,255,.18)';cx2.lineWidth=1;for(let k=0;k<32;k++){cx2.beginPath();cx2.moveTo(k*16,0);cx2.lineTo(k*16,512);cx2.stroke();cx2.beginPath();cx2.moveTo(0,k*16);cx2.lineTo(512,k*16);cx2.stroke()}cx2.fillStyle='#cfe0ff';for(let i=0;i<=8;i++)for(let j=0;j<=8;j++){cx2.beginPath();cx2.arc(i*64,j*64,2.6,0,7);cx2.fill()}
+ const av=document.createElement('canvas');av.width=av.height=256;const ag=av.getContext('2d');const gr=ag.createRadialGradient(128,150,10,128,128,128);gr.addColorStop(0,'#fff');gr.addColorStop(.55,'#fff');gr.addColorStop(1,'#000');ag.fillStyle=gr;ag.fillRect(0,0,256,256);
+ const alpha=new THREE.CanvasTexture(av);
+ const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;tex.anisotropy=8;
+ const board=new THREE.Mesh(new THREE.PlaneGeometry(16,16),new THREE.MeshPhysicalMaterial({map:tex,emissiveMap:tex,emissive:0x5b86ff,emissiveIntensity:.55,alphaMap:alpha,transparent:true,depthWrite:false,roughness:.35,metalness:.1,clearcoat:.7,clearcoatRoughness:.25,envMapIntensity:.5}));board.rotation.x=-Math.PI/2;board.position.set(1,-.001,-1);board.receiveShadow=true;S.add(board);
+ // --- AI layer: the king (human leadership) stays solid; queen and pawn become holographic AI agents,
+ // the board lights up as a computing grid and data pulses flow from the king to every agent.
+ const holo=(g)=>{g.traverse(o=>{if(o.isMesh){o.castShadow=false;const geo=o.geometry;
+   o.material=new THREE.MeshBasicMaterial({color:0x2f5bff,transparent:true,opacity:.1,blending:THREE.AdditiveBlending,depthWrite:false,fog:false});
+   const w=new THREE.LineSegments(new THREE.EdgesGeometry(geo,8),new THREE.LineBasicMaterial({color:0x8fb8ff,transparent:true,opacity:.55,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));o.add(w)}})};
+ holo(queen);holo(pawn);
+ const tiles=new THREE.InstancedMesh(new THREE.PlaneGeometry(1.86,1.86),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.9,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}),64);
+ tiles.rotation.x=-Math.PI/2;tiles.position.set(0,.01,0);
+ const dm=new THREE.Object3D(),TC=[];let n=0;
+ for(let i=0;i<8;i++)for(let j=0;j<8;j++){const x=-6+2*i,z=-8+2*j;dm.position.set(x,-z,0);dm.updateMatrix();tiles.setMatrixAt(n,dm.matrix);TC.push({x,z,r:Math.sin(i*12.9898+j*78.233)*43758.5453%1});n++}
+ tiles.instanceMatrix.needsUpdate=true;tiles.setColorAt(0,new THREE.Color(0));S.add(tiles);
+ const col=new THREE.Color();
+ const glow=t=>{TC.forEach((c,k)=>{const d=Math.hypot(c.x,c.z);const wv=Math.max(0,Math.sin(d*.9-t*1.6));const fall=Math.max(0,1-Math.hypot(c.x-1,c.z+3)/8.5)*Math.max(.25,1-Math.max(0,c.z+1)/6);const on=Math.abs(c.r)>.35?1:.25;const v=(.03+wv*.22*on)*fall;col.setRGB(.12*v,.32*v,1*v);tiles.setColorAt(k,col)});tiles.instanceColor.needsUpdate=true};
+ const nodes=[[-2,.05,-6],[4,.05,-6],[-4,.05,-2],[2,.05,-10],[6,.05,-2]];
+ const flows=nodes.map(([x,y,z],k)=>{const c=new THREE.QuadraticBezierCurve3(new THREE.Vector3(0,.1,0),new THREE.Vector3(x*.5,1.6+k*.2,z*.5),new THREE.Vector3(x,y,z));
+   const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints(c.getPoints(60)),new THREE.LineBasicMaterial({color:0x6f9bff,transparent:true,opacity:.45,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));S.add(l);
+   const dot=new THREE.Mesh(new THREE.SphereGeometry(.07,12,10),new THREE.MeshBasicMaterial({color:0xcfe0ff,fog:false}));S.add(dot);
+   const ring=new THREE.Mesh(new THREE.RingGeometry(.25,.32,40),new THREE.MeshBasicMaterial({color:0x8fb8ff,transparent:true,opacity:.6,side:THREE.DoubleSide,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));ring.rotation.x=-Math.PI/2;ring.position.set(x,.03,z);S.add(ring);
+   return {c,dot,ring,o:k*.21}});
+ const pulse=t=>{flows.forEach(f=>{const u=(t*.35+f.o)%1;f.dot.position.copy(f.c.getPoint(u));const s2=1+((t*.8+f.o)%1)*.8;f.ring.scale.setScalar(s2);f.ring.material.opacity=.6*(1-((t*.8+f.o)%1))})};
+ glow(0);pulse(0);scanAt(.5);
+ S.add(new THREE.HemisphereLight(0x8fb2ff,0x02030a,.25));
+ const key=new THREE.DirectionalLight(0xf2f5ff,1.25);key.position.set(4,10,5);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.camera.left=-7;key.shadow.camera.right=7;key.shadow.camera.top=8;key.shadow.camera.bottom=-6;key.shadow.camera.near=1;key.shadow.camera.far=30;key.shadow.bias=-.0004;key.shadow.radius=5;S.add(key);
+ const rim=new THREE.SpotLight(0x4f7dff,5,30,Math.PI/6,.6,1);rim.position.set(5,8,-6);rim.target=king;S.add(rim);
+ const rim2=new THREE.SpotLight(0xa9c3ff,2.2,30,Math.PI/6,.7,1);rim2.position.set(-6,6,-4);rim2.target=king;S.add(rim2);
+ let narrow=false;
+ const MOBD=14.8,MOBY=2.45;
+ const size=()=>{const w=host.clientWidth,hh=host.clientHeight;if(!w||!hh)return;R.setSize(w,hh,false);C.aspect=w/hh;narrow=w/hh<1;
+  // low camera, king large and cropped by the bottom edge, as on the cover
+  const mob=innerWidth<=760;const asp=w/hh;const d=mob?MOBD:Math.max(14.5,(asp<1?14.5/asp:14.5));C.fov=30;C.position.set(.2,mob?2.6:3,d);C.lookAt(.2,mob?MOBY:2.35,0);C.updateProjectionMatrix()};
+ const ro3=new ResizeObserver(size);ro3.observe(host);size();
+ const rm=matchMedia("(prefers-reduced-motion: reduce)");
+ let tx=0,ty=0,cx=0,cy=0,vis=true;
+ tr.addEventListener("pointermove",e=>{const r=tr.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5)*2;ty=((e.clientY-r.top)/r.height-.5)*2});
+ tr.addEventListener("pointerleave",()=>{tx=0;ty=0});
+ const io3=new IntersectionObserver(es=>{vis=es[0].isIntersecting},{threshold:0});io3.observe(tr);
+ let last=performance.now(),ang=-.35,tw=0;
+ const loop=now=>{requestAnimationFrame(loop);const dt=Math.min((now-last)/1000,.05);last=now;if(!vis)return;
+  const ve=document.getElementById("hero-vid");const still=rm.matches||!!(ve&&ve.dataset.user);
+  cx+=(tx-cx)*.05;cy+=(ty-cy)*.05;
+  if(!still){ang+=dt*.12;tw+=dt;glow(tw);pulse(tw);scanAt(tw);rise(dt)}
+  king.rotation.y=ang+cx*.4;queen.rotation.y=-ang*.6;pawn.rotation.y=ang*.4;queen.position.y=.12+Math.sin(tw*1.1)*.08;pawn.position.y=.1+Math.sin(tw*1.3+1)*.08;
+  S.rotation.y=cx*.06;S.rotation.x=cy*.03;
+  R.render(S,C)};
+ requestAnimationFrame(loop);
+}
+}
+</script>
+<style>
+.ctl{flex-shrink:0}
+@media(max-width:760px){
+ .tr{flex-direction:column;align-items:stretch}
+ .tr .bn,.tr.has3d .bn{max-width:none}
+ .ctl button{flex:0 0 44px}
+ .wc .im:has(.cov){aspect-ratio:16/9}
+}
+@media(pointer:coarse){.nxl,a.sub,.ft a,.bn .ln a,.logo{display:inline-flex;align-items:center;min-height:44px}}
+@media(pointer:coarse) and (min-width:761px){.nav .sp>a:not(.btn),.navlink{display:inline-flex;align-items:center;min-height:44px}}
+.nav .btn.solid{gap:0}
+@media(max-width:420px){.nav .btn .lgx{display:none}}
+@media(max-width:760px){
+ .tr.has3d{--mh:calc(100vw - 2*max(4vw,16px))}
+ .tr.has3d video{aspect-ratio:auto;height:var(--mh)}
+ .tr.has3d .k3{width:100%!important;height:var(--mh)}
+ .tr.has3d::before{height:var(--mh)}
+ .tr.has3d .k3 canvas{-webkit-mask-image:none;mask-image:none}
+ .tr.has3d .vbtn{top:calc(var(--mh) - 56px)}
+ .tr.has3d .k3c{display:flex;top:12px;bottom:auto;left:12px;right:auto;font-size:12px;padding:5px 10px}
+}
+
+</style>
+</body>
+</html>
