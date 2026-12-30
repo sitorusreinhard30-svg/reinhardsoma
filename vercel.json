@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "reinhardsoma.vercel.app"
+        }
+      ],
+      "destination": "https://reinhardsoma.com/:path*",
+      "permanent": true
+    }
+  ]
+}
